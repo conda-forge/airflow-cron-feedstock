@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: airflow-cron
-  version: "0.1.2"
+  version: "0.1.3"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/airflow-cron/airflow_cron-${{ version }}.tar.gz
-  sha256: 28640d36bde4230f110e9d617535281a2dadbe0671fd7515b46d3cc3a0b262fa
+  sha256: 33dd1cd4ab655d49a51bc2802330c1e5f8ca30e28acd462f0371da37494fbb47
 
 build:
   number: 0
